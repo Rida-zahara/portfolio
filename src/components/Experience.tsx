@@ -5,7 +5,7 @@ import { Section } from './SectionHead'
 export function Experience() {
   const reduce = useReducedMotion()
   return (
-    <Section id="experience" title="Experience" intro="Internships, programs and training, in the order I list them on my resume.">
+    <Section id="experience" title="Experience" intro="This is where I have gained my experience. Thank you for trusting me and giving me the opportunity.">
       <ol className="timeline">
         {experience.map((e) => (
           <motion.li key={e.organization} className="tl-item" initial={reduce ? false : { opacity: 0, x: -10 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: '-60px' }}>
