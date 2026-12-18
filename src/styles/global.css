@@ -43,7 +43,7 @@ ul, ol { padding: 0; margin: 0; list-style: none; }
 .nav-links a[aria-current='true'], .nav-contact[aria-current='true'] { color: var(--gold); border-color: var(--gold); }
 .nav-actions { display: flex; align-items: center; gap: 18px; }
 .nav-contact, .nav-resume { display: none; }
-.mobile-menu { position: fixed; inset: var(--nav-h) 0 0 0; background: var(--bg); padding: 24px var(--pad); display: flex; flex-direction: column; overflow-y: auto; }
+.mobile-menu { position: fixed; top: var(--nav-h); left: 0; right: 0; bottom: 0; z-index: 49; height: calc(100dvh - var(--nav-h)); background: var(--bg); padding: 16px var(--pad) calc(24px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; }
 .mobile-menu a:not(.btn) { font: 600 1.6rem var(--display); padding: 12px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
 .mobile-menu a[aria-current='true'] { color: var(--gold); }
 .mobile-cta { margin-top: 24px; }

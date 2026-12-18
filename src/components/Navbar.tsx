@@ -30,6 +30,7 @@ export function Navbar() {
   }, [open])
 
   return (
+    <>
     <header className={`nav ${scrolled ? 'nav-solid' : ''}`}>
       <div className="wrap nav-inner">
         <a href="#home" className="brand" aria-label="Rida Zahara N, home">RZ</a>
@@ -46,14 +47,15 @@ export function Navbar() {
           </button>
         </div>
       </div>
-      {open && (
-        <div className="mobile-menu" role="dialog" aria-label="Menu">
-          {sections.map(([id, label]) => (
-            <a key={id} href={`#${id}`} onClick={() => setOpen(false)} aria-current={active === id ? 'true' : undefined}>{label}</a>
-          ))}
-          <div className="mobile-cta"><DownloadResume /></div>
-        </div>
-      )}
     </header>
+    {open && (
+      <div className="mobile-menu" role="dialog" aria-label="Menu">
+        {sections.map(([id, label]) => (
+          <a key={id} href={`#${id}`} onClick={() => setOpen(false)} aria-current={active === id ? 'true' : undefined}>{label}</a>
+        ))}
+        <div className="mobile-cta"><DownloadResume /></div>
+      </div>
+    )}
+    </>
   )
 }
