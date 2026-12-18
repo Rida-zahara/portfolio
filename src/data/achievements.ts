@@ -24,6 +24,7 @@ export const achievements: Achievement[] = [
     date: '2026',
     recognition: 'First prize',
     description: "Won first prize in the Mind Maze event at Dextra'26 as part of a four-member team from S6 CSE C.",
+    images: ['/gallery/dextra26-mind-maze.jpg'],
   },
   {
     title: 'HackFIT 4.0',
